@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 775 142" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="title desc">
+  <title id="title">Morrow Coffee</title><desc id="desc">Morrow wordmark</desc>
+  <g fill="currentColor">
+    <path d="M9 122V21h33l27 47 27-47h33v101H96V72L69 117 42 72v50H9Z"/>
+    <path fill-rule="evenodd" d="M194 18c-34 0-56 21-56 53s22 54 56 54 56-22 56-54-22-53-56-53Zm0 29c14 0 23 10 23 24 0 15-9 25-23 25s-23-10-23-25c0-14 9-24 23-24Z"/>
+    <path d="M261 122V21h49c30 0 48 14 48 40 0 15-7 27-19 33l25 28h-40l-18-23h-12v23h-33Zm33-52h15c10 0 16-4 16-11 0-8-6-11-16-11h-15v22Zm77 52V21h49c30 0 48 14 48 40 0 15-7 27-19 33l25 28h-40l-18-23h-12v23h-33Zm33-52h15c10 0 16-4 16-11 0-8-6-11-16-11h-15v22Z"/>
+    <path fill-rule="evenodd" d="M535 18c-34 0-56 21-56 53s22 54 56 54 56-22 56-54-22-53-56-53Zm0 29c14 0 23 10 23 24 0 15-9 25-23 25s-23-10-23-25c0-14 9-24 23-24Z"/>
+    <path d="M606 21h33l14 59 17-59h30l17 59 14-59h34l-28 101h-34l-18-57-17 57h-34L606 21Z"/>
+  </g>
+</svg>
